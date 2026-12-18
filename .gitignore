@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Secrets: never commit real keys or passwords. Copy backend/.env.example to backend/.env instead.
+.env
+.env.*
+!.env.example
+
+# Logs and editor/OS files
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

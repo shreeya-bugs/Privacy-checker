@@ -1,0 +1,6 @@
+.logo{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;color:var(--text);font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:-.01em;white-space:nowrap}
+.logo b{font-weight:700;color:var(--brand)}
+.logo i{display:none}
+.mark{width:22px;height:24px}
+.mark path{fill:var(--brand);stroke:var(--brand);stroke-width:4;stroke-linejoin:round}
+.mark circle{fill:#fff}

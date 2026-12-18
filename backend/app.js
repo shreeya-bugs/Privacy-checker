@@ -1,0 +1,13 @@
+const express = require('express');
+const helmet = require('helmet');
+const cors = require('cors');
+const { clientOrigin } = require('./config/env');
+const app = express();
+app.disable('x-powered-by');
+app.use(helmet());
+app.use(cors({ origin: clientOrigin }));
+app.use(express.json({ limit: '100kb' }));
+app.use('/api', require('./routes'));
+app.use((_q, s) => s.status(404).json({ message: 'Not found' }));
+app.use(require('./middleware/error'));
+module.exports = app;

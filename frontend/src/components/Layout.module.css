@@ -1,0 +1,18 @@
+.header{position:sticky;top:0;z-index:20;padding:.9rem 1.5rem 0;background:linear-gradient(var(--bg) 70%,transparent)}
+.inner{max-width:1140px;margin:0 auto;padding:.5rem .55rem .5rem 1.2rem;display:flex;align-items:center;gap:.8rem;flex-wrap:nowrap;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.nav{display:flex;gap:.15rem;flex-wrap:nowrap;flex:1;justify-content:center;min-width:0}
+.nav a{white-space:nowrap;padding:.45rem .8rem;border-radius:10px;text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem;transition:color .15s,background .15s}
+.nav a:hover{color:var(--text);background:var(--bg-2)}
+.active{background:var(--ink)!important;color:var(--ink-text)!important}
+.inner > a:first-child{flex:none}
+.right{display:flex;align-items:center;gap:.5rem;flex:none}
+.user{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:.95rem}
+.right button:not([role=switch]){padding:.5rem 1rem;font-size:.88rem}
+.bell{position:relative}.bell summary{list-style:none;cursor:pointer;font-size:1.05rem;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--bg-2)}
+.bell summary::-webkit-details-marker{display:none}
+.dot{position:absolute;top:-3px;right:-3px;background:var(--brand);color:#fff;font-size:.62rem;font-weight:800;border-radius:99px;padding:.05rem .35rem}
+.menu{position:absolute;right:0;top:2.8rem;background:var(--card-2);border:1px solid var(--line);border-radius:18px;width:320px;padding:.5rem;box-shadow:var(--shadow-lg)}
+.menu a{display:block;padding:.6rem;border-radius:12px;text-decoration:none;color:var(--text);font-size:.9rem}.menu a:hover{background:var(--bg-2)}
+.menu a small{display:block;color:var(--muted);margin-top:.15rem}.unread{background:var(--brand-soft)}.menu p{margin:.6rem;color:var(--muted)}
+@media (max-width:1180px){.inner{flex-wrap:wrap}.nav{order:3;flex-basis:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.right{margin-left:auto}}

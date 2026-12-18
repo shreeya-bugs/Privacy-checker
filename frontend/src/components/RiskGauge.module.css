@@ -1,0 +1,14 @@
+.wrap{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
+.ring{width:150px;height:150px;flex:none;transform:rotate(-90deg);overflow:visible}
+.ring text{transform:rotate(90deg);transform-origin:60px 60px;text-anchor:middle;fill:var(--text)}
+.ticks{fill:none;stroke:var(--line);stroke-width:1;stroke-dasharray:1.5 4.55}
+.track{fill:none;stroke:var(--bg-2);stroke-width:10}
+.arc{fill:none;stroke:currentColor;stroke-width:10;stroke-linecap:round}
+.num{font-family:var(--display);font-size:32px;font-weight:700}
+.of{font-family:var(--mono);font-size:10px;fill:var(--muted)!important}
+.kicker{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.level{display:block;font-family:var(--display);font-weight:700;font-size:1.9rem;text-transform:capitalize;line-height:1.1}
+.minimal{color:var(--ok)}.low{color:var(--info)}.medium{color:var(--warn)}.high{color:var(--bad)}
+.why{margin-top:.9rem;font-size:.92rem}.why summary{cursor:pointer;color:var(--text);font-weight:600;text-decoration:underline;text-decoration-color:var(--brand);text-underline-offset:4px}.why ul{padding-left:1.1rem}
+.why li b{font-family:var(--mono);color:var(--brand)}
+.note{color:var(--muted);font-size:.8rem}.empty{color:var(--muted)}

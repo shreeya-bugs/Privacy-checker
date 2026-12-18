@@ -1,0 +1,9 @@
+.toggle{--w:58px;--h:32px;width:var(--w);height:var(--h);padding:3px;border-radius:999px;flex:none;background:var(--bg-2);box-shadow:inset 0 1px 3px #00000026}
+.toggle:hover{transform:none}
+.on{background:#2a2a28}
+.knob{display:grid;place-items:center;width:calc(var(--h) - 6px);height:calc(var(--h) - 6px);border-radius:50%;font-size:.8rem;line-height:1;color:#040305;
+  background:#fff;box-shadow:0 2px 6px #0000003d;transition:transform .45s cubic-bezier(.68,-.35,.27,1.35),background .3s}
+.on .knob{transform:translateX(calc(var(--w) - var(--h)));background:var(--brand);color:#fff}
+.big{--w:136px;--h:68px;padding:6px;vertical-align:middle}
+.big .knob{font-size:1.6rem}
+.knob svg{width:58%;height:58%}

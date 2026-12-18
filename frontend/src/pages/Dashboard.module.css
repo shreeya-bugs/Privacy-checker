@@ -1,0 +1,16 @@
+.sig{display:flex;align-items:center;gap:.8rem;padding:.6rem 0;border-bottom:1px solid var(--line)}.sig:last-child{border-bottom:0}
+.sigName{flex:1;text-transform:capitalize;font-weight:600}
+.count{font-family:var(--display);font-size:1.7rem;font-weight:500;color:var(--brand)}
+.spark{width:100%;height:auto;overflow:visible}
+.line{fill:none;stroke:var(--brand);stroke-width:2;stroke-linejoin:round}
+.area{fill:color-mix(in srgb,var(--brand) 12%,transparent)}
+.dot{fill:var(--card);stroke:var(--brand);stroke-width:1.5}
+.meter{height:10px;border-radius:99px;background:var(--bg-2);overflow:hidden;margin:.4rem 0 .6rem}
+.meter div{height:100%;border-radius:99px;background:var(--brand)}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.check li{display:flex;gap:.7rem;align-items:baseline;padding:.65rem .9rem;border-radius:14px;background:var(--bg-2)}
+.check li span{font-family:var(--mono);color:var(--muted)}.check li em{color:var(--muted);font-style:normal;font-size:.85rem}
+.check .ok span{color:var(--ok)}
+.more{font-family:var(--mono);font-size:.75rem;color:var(--muted);margin:.3rem 0 0}
+.nums{display:flex;gap:1.6rem;margin-bottom:.6rem}
+.nums div{display:grid}.nums b{font-family:var(--display);font-size:2.6rem;font-weight:500;line-height:1;color:var(--brand);padding-bottom:.35rem;border-bottom:1px solid var(--line);margin-bottom:.35rem}.nums span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-family:var(--mono)}

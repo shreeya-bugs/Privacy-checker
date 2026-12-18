@@ -1,0 +1,5 @@
+import s from './StatusBadge.module.css'
+const LABEL: Record<string, string> = { no_match: 'No match found', exposure_detected: 'Exposure detected', potential_match: 'Potential match', unable_to_verify: 'Unable to verify', scan_failed: 'Scan failed', skipped: 'Skipped', not_started: 'Not started', request_prepared: 'Request prepared', awaiting_approval: 'Awaiting approval', submitted: 'Submitted', awaiting_verification: 'Awaiting verification', removal_confirmed: 'Removal confirmed', rejected: 'Rejected', needs_user_action: 'Needs user action' }
+const TONE: Record<string, string> = { no_match: 'ok', removal_confirmed: 'ok', exposure_detected: 'bad', rejected: 'bad', scan_failed: 'bad', potential_match: 'warn', needs_user_action: 'warn', awaiting_approval: 'warn', unable_to_verify: 'grey', submitted: 'info', awaiting_verification: 'info', request_prepared: 'info' }
+export const statusLabel = (k: string) => LABEL[k] || k
+export default function StatusBadge({ status }: { status: string }) { return <span className={`${s.badge} ${s[TONE[status] || 'grey']}`}>{statusLabel(status)}</span> }
