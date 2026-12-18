@@ -4,7 +4,7 @@ A short guide for teammates. Each step is a command you type in a terminal (Powe
 
 ## 1. One-time setup
 
-1. Install **Node.js 20 or newer** (https://nodejs.org), **Git** (https://git-scm.com) and **MongoDB Community Server** (https://www.mongodb.com/try/download/community). Alternatively, use a free MongoDB Atlas database and put its link in `MONGODB_URI`.
+1. Install **Node.js 20 or newer** (https://nodejs.org) and **Git** (https://git-scm.com). You do not need to install MongoDB: the team shares one free MongoDB Atlas database in the cloud.
 2. Accept the GitHub invite you got by email, then download the code:
    ```
    git clone <repo link>
@@ -14,7 +14,11 @@ A short guide for teammates. Each step is a command you type in a terminal (Powe
    - Windows: `copy backend\.env.example backend\.env`
    - Mac/Linux: `cp backend/.env.example backend/.env`
 
-   Open `backend/.env` and set `JWT_SECRET` to any long random text. The optional free keys are explained in the README.
+   Open `backend/.env` and:
+   - set `MONGODB_URI` to the shared database link the project owner sends you **privately** (chat or DM, never GitHub). It looks like `mongodb+srv://...mongodb.net/privacy_checker?...`;
+   - set `JWT_SECRET` to any long random text.
+
+   The optional free keys are explained in the README. Because the database is shared, everyone sees the same test accounts and scans. Use made-up test data, not real personal details of other people.
 4. Install packages:
    ```
    cd backend
@@ -53,6 +57,6 @@ Then open the repo on GitHub, click **Compare & pull request**, describe what yo
 
 ## Rules
 
-- **Never commit `.env`** or any real password or API key. `.gitignore` already blocks `.env`.
+- **Never commit `.env`** or any real password or API key. `.gitignore` already blocks `.env`. If the database link ever leaks, tell the owner so they can change the database password in Atlas.
 - Keep the project's honesty rules: only show which *kinds* of data leaked, never leaked values. Never mark a removal as done without the user confirming it. Ask for consent before every check.
 - Keep the design style (violet accent, grid background, bento tiles). The design tokens live in `frontend/src/index.css`.
